@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A modern, reusable HTML5, CSS3 and Vanilla JavaScript component library featuring Button, Card and Modal components." />
+  <title>SDM UI — Reusable Component Library</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='sans-serif' font-size='30' font-weight='800' fill='white'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="Documentation navigation">
+      <div class="sidebar__brand">
+        <div class="brand-mark" aria-hidden="true">SDM</div>
+        <div class="brand-text">
+          <strong>Component Library</strong>
+          <span>UI Kit v1.0</span>
+        </div>
+        <button class="sidebar__close" id="sidebarClose" type="button" aria-label="Close navigation">
+          <span data-icon="close" data-size="18"></span>
+        </button>
+      </div>
+
+      <p class="sidebar__label">Documentation</p>
+      <nav class="sidebar__nav">
+        <a class="sidebar__link is-active" href="#overview"><span data-icon="sparkles" data-size="18"></span> Overview</a>
+        <a class="sidebar__link" href="#buttons"><span data-icon="bolt" data-size="18"></span> Button Component</a>
+        <a class="sidebar__link" href="#cards"><span data-icon="layers" data-size="18"></span> Card Component</a>
+        <a class="sidebar__link" href="#modals"><span data-icon="external" data-size="18"></span> Modal Component</a>
+        <a class="sidebar__link" href="#composer"><span data-icon="settings" data-size="18"></span> Live Composer</a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <strong>SDM Technology</strong>
+        Full Stack Internship Project<br />
+        HTML5 · CSS3 · Vanilla JS
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Main Column -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar__left">
+          <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span data-icon="layers" data-size="20"></span>
+          </button>
+          <div class="topbar__crumb">Components / <strong id="currentSection">Overview</strong></div>
+        </div>
+        <div class="topbar__right">
+          <span class="version-pill">v1.0.0</span>
+          <a class="topbar__github" href="README.md" target="_blank" rel="noopener">
+            <span data-icon="code" data-size="15"></span><span>Docs</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="content">
+        <!-- ==================== OVERVIEW ==================== -->
+        <section class="doc-section" id="overview">
+          <div class="hero">
+            <span class="hero__eyebrow"><span data-icon="sparkles" data-size="14"></span> SDM Technology · Full Stack Internship</span>
+            <h1>Build faster with reusable UI components.</h1>
+            <p>A lightweight, dependency-free component library built with semantic HTML5, modern CSS3 (Flexbox &amp; Grid) and clean Vanilla JavaScript. Every component is configurable, accessible and ready for production.</p>
+            <div class="hero__actions" id="heroActions"></div>
+          </div>
+
+          <div class="stats-strip" aria-label="Library at a glance">
+            <div class="stat-box"><strong>3</strong><span>Core components</span></div>
+            <div class="stat-box"><strong>7</strong><span>Button variants</span></div>
+            <div class="stat-box"><strong>5</strong><span>Card styles</span></div>
+            <div class="stat-box"><strong>0</strong><span>External dependencies</span></div>
+          </div>
+
+          <div class="subhead"><h3>What's included</h3><span>Generated with UI.createCardGrid()</span></div>
+          <div id="overviewCards"></div>
+
+          <div class="code-block" data-code="overview"></div>
+        </section>
+
+        <!-- ==================== BUTTON COMPONENT ==================== -->
+        <section class="doc-section" id="buttons">
+          <div class="section-head">
+            <span class="section-head__tag">Component 01</span>
+            <h2>Button Component</h2>
+            <p>Flexible action buttons with seven semantic variants, three sizes, two shapes, icon slots, loading indicators and full disabled / keyboard accessibility.</p>
+          </div>
+
+          <div class="subhead"><h3>Variants</h3><span>7 configurable styles</span></div>
+          <div class="demo-panel">
+            <div class="demo-panel__title"><span data-icon="bolt" data-size="15"></span> Live variants — click any button</div>
+            <div class="demo-row" id="buttonVariants"></div>
+          </div>
+
+          <div class="subhead"><h3>Sizes &amp; Shapes</h3><span>sm · md · lg / rounded · pill</span></div>
+          <div class="demo-panel">
+            <div class="demo-row" id="buttonSizes"></div>
+            <div class="demo-row" id="buttonShapes"></div>
+          </div>
+
+          <div class="subhead"><h3>States, Icons &amp; Click Handling</h3><span>Disabled, loading, icon-only &amp; full width</span></div>
+          <div class="demo-panel">
+            <div class="demo-row" id="buttonStates"></div>
+            <div class="demo-row" id="buttonIcons"></div>
+            <div class="demo-row" id="buttonFullWidth"></div>
+            <div class="event-log" id="buttonEventLog" aria-live="polite">
+              <div class="event-log__title">Click events</div>
+              <ul id="buttonEventList"><li>Click a demo button to see its event handler fire.</li></ul>
+            </div>
+          </div>
+
+          <div class="subhead"><h3>Interactive Button Playground</h3><span>Change options and copy the generated code</span></div>
+          <div class="demo-panel playground">
+            <div class="playground__stage">
+              <div id="playgroundButton"></div>
+              <span class="playground__stage-hint">Click the preview button to trigger onClick</span>
+            </div>
+            <div class="playground__controls">
+              <div class="control-group">
+                <label for="pgVariant">Variant</label>
+                <select class="control-select" id="pgVariant">
+                  <option value="primary">Primary</option><option value="secondary">Secondary</option>
+                  <option value="success">Success</option><option value="danger">Danger</option>
+                  <option value="warning">Warning</option><option value="outline">Outline</option>
+                  <option value="ghost">Ghost</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="pgSize">Size</label>
+                <select class="control-select" id="pgSize">
+                  <option value="sm">Small</option><option value="md" selected>Medium</option><option value="lg">Large</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="pgShape">Shape</label>
+                <select class="control-select" id="pgShape">
+                  <option value="rounded">Rounded</option><option value="pill">Pill</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="pgIcon">Icon</label>
+                <select class="control-select" id="pgIcon">
+                  <option value="">None</option><option value="plus">plus</option>
+                  <option value="download">download</option><option value="check">check</option>
+                  <option value="heart">heart</option><option value="sparkles">sparkles</option>
+                  <option value="arrowRight">arrowRight</option><option value="trash">trash</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="pgLabel">Label</label>
+                <input class="control-input" id="pgLabel" type="text" value="Get Started" maxlength="28" />
+              </div>
+              <div class="control-switches">
+                <label class="control-switch"><input type="checkbox" id="pgDisabled" /> Disabled</label>
+                <label class="control-switch"><input type="checkbox" id="pgLoading" /> Loading</label>
+              </div>
+            </div>
+          </div>
+          <div class="code-block" data-code="playgroundButton"></div>
+          <div class="table-wrap">
+            <table class="props-table">
+              <thead><tr><th>Option</th><th>Type / Values</th><th>Default</th><th>Description</th></tr></thead>
+              <tbody>
+                <tr><td><code>label</code></td><td>string</td><td>'Button'</td><td>Visible button text</td></tr>
+                <tr><td><code>variant</code></td><td>primary | secondary | success | danger | warning | outline | ghost</td><td>'primary'</td><td>Visual semantic style</td></tr>
+                <tr><td><code>size</code></td><td>sm | md | lg</td><td>'md'</td><td>Padding and font size</td></tr>
+                <tr><td><code>shape</code></td><td>rounded | pill</td><td>'rounded'</td><td>Corner geometry</td></tr>
+                <tr><td><code>icon</code></td><td>icon key | SVG string | Node</td><td>null</td><td>Inline SVG icon</td></tr>
+                <tr><td><code>iconPosition</code></td><td>left | right</td><td>'left'</td><td>Icon placement</td></tr>
+                <tr><td><code>iconOnly</code></td><td>boolean</td><td>false</td><td>Square icon button (requires ariaLabel)</td></tr>
+                <tr><td><code>disabled</code></td><td>boolean</td><td>false</td><td>Disabled state</td></tr>
+                <tr><td><code>loading</code></td><td>boolean</td><td>false</td><td>Spinner + aria-busy + disabled</td></tr>
+                <tr><td><code>fullWidth</code></td><td>boolean</td><td>false</td><td>Stretches to 100% width</td></tr>
+                <tr><td><code>onClick</code></td><td>(event, button) =&gt; void</td><td>null</td><td>Click event handler</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ==================== CARD COMPONENT ==================== -->
+        <section class="doc-section" id="cards">
+          <div class="section-head">
+            <span class="section-head__tag">Component 02</span>
+            <h2>Card Component</h2>
+            <p>One configurable card factory covering image, profile, product, information and feature layouts. Cards use CSS Grid for responsive arrangement and smooth hover elevation.</p>
+          </div>
+
+          <div class="subhead"><h3>Image &amp; Product Cards</h3><span>Responsive 3-column CSS Grid</span></div>
+          <div id="mediaCards"></div>
+
+          <div class="subhead"><h3>Profile Cards</h3><span>Avatar, stats &amp; action buttons</span></div>
+          <div id="profileCards"></div>
+
+          <div class="subhead"><h3>Information &amp; Feature Cards</h3><span>Icon badges, feature lists &amp; tags</span></div>
+          <div id="infoCards"></div>
+
+          <div class="code-block" data-code="cards"></div>
+          <div class="table-wrap">
+            <table class="props-table">
+              <thead><tr><th>Option</th><th>Type / Values</th><th>Default</th><th>Description</th></tr></thead>
+              <tbody>
+                <tr><td><code>type</code></td><td>image | profile | product | information | feature</td><td>'information'</td><td>Card layout style</td></tr>
+                <tr><td><code>image</code> / <code>avatar</code></td><td>string (URL)</td><td>null</td><td>Cover image / circular avatar</td></tr>
+                <tr><td><code>icon</code></td><td>icon key</td><td>null</td><td>Icon badge for info &amp; feature cards</td></tr>
+                <tr><td><code>badge</code> / <code>badgeTone</code></td><td>string / primary|success|warning|danger|neutral</td><td>null / 'primary'</td><td>Corner status pill</td></tr>
+                <tr><td><code>title</code> / <code>subtitle</code> / <code>description</code></td><td>string</td><td>''</td><td>Card text content</td></tr>
+                <tr><td><code>price</code> / <code>oldPrice</code> / <code>rating</code></td><td>string / string / number</td><td>null</td><td>Product metadata row</td></tr>
+                <tr><td><code>features</code> / <code>tags</code> / <code>stats</code></td><td>Array</td><td>[]</td><td>Lists, pills and profile stats</td></tr>
+                <tr><td><code>actions</code></td><td>button config | button config[]</td><td>[]</td><td>Footer buttons (uses UI.createButton)</td></tr>
+                <tr><td><code>onClick</code></td><td>(event, card) =&gt; void</td><td>null</td><td>Optional whole-card click handler</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ==================== MODAL COMPONENT ==================== -->
+        <section class="doc-section" id="modals">
+          <div class="section-head">
+            <span class="section-head__tag">Component 03</span>
+            <h2>Modal Component</h2>
+            <p>Accessible dialog system with overlay, smooth open/close animations, Escape key and outside-click dismissal, focus trapping, scroll locking and Promise-based <code>confirm()</code> / <code>alert()</code> helpers.</p>
+          </div>
+
+          <div class="subhead"><h3>Demonstrations</h3><span>Try keyboard &amp; overlay dismissal</span></div>
+          <div class="demo-panel">
+            <div class="demo-panel__title"><span data-icon="external" data-size="15"></span> Launch a modal</div>
+            <div class="demo-row" id="modalTriggers"></div>
+          </div>
+
+          <div class="code-block" data-code="modals"></div>
+          <div class="table-wrap">
+            <table class="props-table">
+              <thead><tr><th>Option</th><th>Type / Values</th><th>Default</th><th>Description</th></tr></thead>
+              <tbody>
+                <tr><td><code>title</code> / <code>subtitle</code></td><td>string</td><td>'Dialog' / null</td><td>Header text</td></tr>
+                <tr><td><code>content</code></td><td>string | Node | Node[] | (api) =&gt; content</td><td>null</td><td>Body content (text, DOM, or factory)</td></tr>
+                <tr><td><code>contentHTML</code></td><td>trusted HTML string</td><td>null</td><td>HTML body markup</td></tr>
+                <tr><td><code>size</code></td><td>sm | md | lg</td><td>'md'</td><td>Dialog max width</td></tr>
+                <tr><td><code>confirmText</code> / <code>cancelText</code></td><td>string</td><td>'Confirm' / 'Cancel'</td><td>Footer button labels</td></tr>
+                <tr><td><code>confirmVariant</code> / <code>cancelVariant</code></td><td>button variant</td><td>'primary' / 'secondary'</td><td>Footer button styles</td></tr>
+                <tr><td><code>showConfirm</code> / <code>showCancel</code> / <code>showClose</code></td><td>boolean</td><td>true</td><td>Toggle controls</td></tr>
+                <tr><td><code>closeOnOverlay</code> / <code>closeOnEscape</code></td><td>boolean</td><td>true</td><td>Dismissal behaviours</td></tr>
+                <tr><td><code>onOpen</code> / <code>onClose</code> / <code>onConfirm</code> / <code>onCancel</code></td><td>Function</td><td>null</td><td>Lifecycle hooks (return false from onConfirm to keep open)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ==================== LIVE COMPOSER ==================== -->
+        <section class="doc-section" id="composer">
+          <div class="section-head">
+            <span class="section-head__tag">Interactive</span>
+            <h2>Live Component Composer</h2>
+            <p>Configure a Card and wire it to a Modal in real time — proving all three components work together through clean, reusable JavaScript APIs.</p>
+          </div>
+
+          <div class="demo-panel playground">
+            <div class="playground__stage" style="align-items: stretch; justify-content: center;">
+              <div id="composerPreview" style="max-width: 340px; width: 100%; margin: 0 auto;"></div>
+            </div>
+            <div class="playground__controls">
+              <div class="control-group">
+                <label for="cpType">Card type</label>
+                <select class="control-select" id="cpType">
+                  <option value="information">Information</option>
+                  <option value="feature">Feature</option>
+                  <option value="product">Product</option>
+                  <option value="profile">Profile</option>
+                  <option value="image">Image</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="cpTitle">Title</label>
+                <input class="control-input" id="cpTitle" type="text" value="Reusable by design" maxlength="40" />
+              </div>
+              <div class="control-group">
+                <label for="cpDescription">Description</label>
+                <input class="control-input" id="cpDescription" type="text" value="Compose cards, buttons and modals from one consistent API." maxlength="90" />
+              </div>
+              <div class="control-group">
+                <label for="cpAction">Action button variant</label>
+                <select class="control-select" id="cpAction">
+                  <option value="primary">Primary</option><option value="success">Success</option>
+                  <option value="outline">Outline</option><option value="danger">Danger</option>
+                  <option value="warning">Warning</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="cpModalTitle">Modal title</label>
+                <input class="control-input" id="cpModalTitle" type="text" value="Component Details" maxlength="40" />
+              </div>
+            </div>
+          </div>
+          <div class="code-block" data-code="composer"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="ui-toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="components/button.js" defer></script>
+  <script src="components/card.js" defer></script>
+  <script src="components/modal.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

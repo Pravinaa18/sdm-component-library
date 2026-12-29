@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Portrait illustration of Aarav Sharma">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#c7d2fe"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#3730a3"/></linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#b)"/>
+  <circle cx="120" cy="98" r="44" fill="#f5cba7"/>
+  <path d="M76 94c0-32 18-52 44-52s44 20 44 52c-6-16-18-24-44-24s-38 8-44 24z" fill="#273244"/>
+  <circle cx="104" cy="98" r="4" fill="#273244"/><circle cx="136" cy="98" r="4" fill="#273244"/>
+  <path d="M108 118c7 7 17 7 24 0" fill="none" stroke="#b47b5a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M40 240c4-54 34-82 80-82s76 28 80 82z" fill="url(#shirt)"/>
+  <path d="M100 160l20 26 20-26" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="4" stroke-linejoin="round"/>
+</svg>

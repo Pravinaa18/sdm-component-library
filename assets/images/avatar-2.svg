@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Portrait illustration of Priya Nair">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d1fae5"/><stop offset="1" stop-color="#a7f3d0"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#065f46"/></linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#b)"/>
+  <path d="M70 104c0-40 20-64 50-64s50 24 50 64v46H70z" fill="#1f2937"/>
+  <circle cx="120" cy="100" r="42" fill="#e8b48c"/>
+  <path d="M78 92c4-30 20-46 42-46s38 16 42 46c-10-14-22-20-42-20s-32 6-42 20z" fill="#1f2937"/>
+  <circle cx="104" cy="100" r="4" fill="#1f2937"/><circle cx="136" cy="100" r="4" fill="#1f2937"/>
+  <path d="M108 120c7 7 17 7 24 0" fill="none" stroke="#a76d4c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M42 240c4-54 34-82 78-82s74 28 78 82z" fill="url(#shirt)"/>
+</svg>
